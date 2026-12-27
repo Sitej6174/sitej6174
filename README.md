@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=700&height=50&lines=BTech+CSE+%40+PMEC+Berhampur;Aspiring+Red+Teamer+%26+OffSec+Learner;Preparing+for+eJPT;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&repeat=true&width=700&height=50&lines=BTech+CSE+%40+PMEC+Berhampur;Aspiring+Red+Teamer+%26+OffSec+Learner;Preparing+for+eJPT;Building+wifiXpose+%26+BusMaster" alt="Typing SVG" />
 </p>
 
 #### *About @sitej6174*
