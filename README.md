@@ -1,5 +1,4 @@
 
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&repeat=true&width=700&height=50&lines=BTech+CSE+%40+PMEC+Berhampur;Aspiring+Red+Teamer+%26+OffSec+Learner;Preparing+for+eJPT;Building+wifiXpose+%26+BusMaster" alt="Typing SVG" />
 </p>
@@ -49,4 +48,13 @@ BTech CSE student (2025–2029) at **PMEC Berhampur, Odisha, India**, working to
   </a>
 </p>
 
+- **💬 Motto:**
+- 🛡️✨ "Securing the Digital World & AI to Empowering Innovation "
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&repeat=true&width=800&height=60&lines=Thanks+for+visiting+my+profile!+%F0%9F%A4%9D%F0%9F%8C%B8;Feel+free+to+explore+my+repositories+and+connect!+%F0%9F%9A%80;Let%27s+make+the+digital+world+safer+together!+%F0%9F%94%90;Stay+curious%2C+stay+secure%2C+stay+awesome!+%E2%9A%A1" alt="Thanks Message" />
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake.svg">
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/obregonia1/obregonia1/master/img/snake.svg">
+</picture>
